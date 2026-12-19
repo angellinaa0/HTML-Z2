@@ -1,0 +1,502 @@
+* {
+  font-family: "Poppins", sans-serif;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 400;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+/* Шапка поверх hero-блока */
+body > header {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+body > header img {
+  display: block;
+  height: 36px;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+header nav ul li {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+}
+
+header nav ul li a,
+header nav ul li a:visited {
+  color: #ffffff;
+  text-decoration: none;
+  padding-bottom: 4px;
+}
+
+header nav ul li:first-child a {
+  border-bottom: 2px solid #ffffff;
+}
+
+body > header > div:last-child {
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+body > header > div:last-child span {
+  color: #ffffff;
+  margin-left: 8px;
+}
+
+body > header > div:last-child span:first-child {
+  color: #9e9e9e;
+}
+
+/* Главный экран */
+#intro {
+  background-color: #111111;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)),
+    url("./images/background-image.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 170px 15px 30px 15px;
+  position: relative;
+}
+
+#intro > div:first-child {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+#intro h1 {
+  font-weight: 700;
+  font-size: 46px;
+  line-height: 1.32;
+  text-transform: uppercase;
+  color: #ffffff;
+  max-width: 740px;
+  margin-bottom: 28px;
+}
+
+#intro button {
+  background: #db2512;
+  padding: 11px 40px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Три карточки внизу hero-блока */
+#intro aside {
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  position: relative;
+  margin: 75px auto -110px auto;
+  z-index: 5;
+}
+
+#intro aside article {
+  background: #ffffff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+  padding: 32px 28px;
+}
+
+#intro aside article::before {
+  content: "";
+  display: block;
+  background-image: url("./images/phone.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 26px;
+  height: 26px;
+  margin-bottom: 16px;
+}
+
+#intro aside article:nth-child(2)::before {
+  background-image: url("./images/calendar.svg");
+}
+
+#intro aside article:nth-child(3)::before {
+  background-image: url("./images/location.svg");
+}
+
+#intro aside article h2 {
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+#intro aside article p {
+  font-weight: 400;
+  font-size: 13px;
+  color: #9e9e9e;
+}
+
+#intro aside article mark {
+  background: transparent;
+  color: inherit;
+  font-weight: inherit;
+}
+
+/* Секция услуг (#services) */
+#services {
+  max-width: 1200px;
+  width: 100%;
+  margin: 170px auto 85px auto;
+  padding: 0 15px;
+}
+
+#services > h2 {
+  font-weight: 700;
+  font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #000000;
+  margin-bottom: 8px;
+}
+
+#services > a,
+#services > a:visited {
+  display: inline-block;
+  font-weight: 400;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #000000;
+  margin-bottom: 36px;
+}
+
+#services > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+#services article {
+  position: relative;
+}
+
+#services figure {
+  margin: 0;
+}
+
+#services figure img {
+  display: block;
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+}
+
+#services figure figcaption {
+  display: block;
+  margin-top: 14px;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #000000;
+}
+
+#services article:hover figure::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 390px;
+  background: rgba(0, 0, 0, 0.72);
+  z-index: 1;
+}
+
+#services article:hover figure::after {
+  content: "+";
+  position: absolute;
+  top: 175px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #db2512;
+  color: #ffffff;
+  font-size: 36px;
+  line-height: 62px;
+  text-align: center;
+  z-index: 2;
+}
+
+/* Тёмный блок «О нас» (#about): вертикальная колонка текста слева, фото справа */
+#about {
+  background-color: #141414;
+  padding: 85px 15px;
+}
+
+#about > div {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+#about > div > div {
+  order: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 0 0 460px;
+  max-width: 460px;
+}
+
+#about figure {
+  order: 2;
+  flex: 0 0 540px;
+  max-width: 540px;
+  margin: 0;
+}
+
+#about h2 {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.38;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 20px;
+}
+
+#about p {
+  color: #b7b7b7;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+#about a,
+#about a:visited {
+  display: inline-block;
+  width: auto;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #ffffff;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #ffffff;
+  text-decoration: none;
+}
+
+#about figure img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+#about figure figcaption {
+  color: #8e8e8e;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* Секция процесса работы (#process) */
+#process {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 85px 15px;
+  text-align: center;
+}
+
+#process h2 {
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 1.08;
+  text-transform: uppercase;
+  color: #000000;
+  margin-bottom: 14px;
+}
+
+#process > p {
+  font-weight: 600;
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #000000;
+  margin-bottom: 50px;
+}
+
+#process > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+#process article {
+  background: #ffffff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+  padding: 28px 26px;
+  text-align: left;
+}
+
+#process article h3 {
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+#process article p {
+  font-weight: 400;
+  font-size: 13px;
+  color: #9e9e9e;
+  line-height: 1.5;
+}
+
+/* Раздел контактной формы (#contacts) */
+#contacts {
+  padding: 80px 15px;
+  background-color: #141414;
+}
+
+#contacts > div {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+#contacts h2 {
+  font-weight: 700;
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  margin-bottom: 34px;
+}
+
+#contacts form {
+  max-width: 540px;
+}
+
+#contacts form > div {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 24px;
+}
+
+#contacts form > div > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+#contacts input,
+#contacts textarea {
+  width: 100%;
+  padding: 8px 0;
+  outline: none;
+  border: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  border-bottom: 1px solid #555555;
+  background-color: transparent;
+}
+
+#contacts input:focus,
+#contacts textarea:focus {
+  border-bottom-color: #ffffff;
+}
+
+#contacts textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+#contacts label {
+  letter-spacing: 0.08em;
+  color: #b7b7b7;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+#contacts button[type="submit"] {
+  background: #db2512;
+  padding: 11px 42px;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* Подвал сайта (<footer>) */
+body > footer {
+  background-color: #ffffff;
+  padding: 0 15px;
+}
+body > footer > div > div {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  height: 95px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+body > footer p,
+body > footer time {
+  font-size: 12px;
+  color: #333333;
+}
+
+body > footer > div > div > div > div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+body > footer a {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+body > footer a img {
+  height: 18px;
+  width: auto;
+}
